@@ -1,0 +1,238 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Sumi\\source\\repos\\ApiDotNetDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2203B2AB-0775-4357-A268-6885B35E3C6A}|ApiDotNetDemo\\ApiDotNetDemo.csproj|c:\\users\\sumi\\source\\repos\\apidotnetdemo\\apidotnetdemo\\models\\devicemanagementcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2203B2AB-0775-4357-A268-6885B35E3C6A}|ApiDotNetDemo\\ApiDotNetDemo.csproj|solutionrelative:apidotnetdemo\\models\\devicemanagementcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2203B2AB-0775-4357-A268-6885B35E3C6A}|ApiDotNetDemo\\ApiDotNetDemo.csproj|c:\\users\\sumi\\source\\repos\\apidotnetdemo\\apidotnetdemo\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2203B2AB-0775-4357-A268-6885B35E3C6A}|ApiDotNetDemo\\ApiDotNetDemo.csproj|solutionrelative:apidotnetdemo\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2203B2AB-0775-4357-A268-6885B35E3C6A}|ApiDotNetDemo\\ApiDotNetDemo.csproj|c:\\users\\sumi\\source\\repos\\apidotnetdemo\\apidotnetdemo\\controllers\\ticketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2203B2AB-0775-4357-A268-6885B35E3C6A}|ApiDotNetDemo\\ApiDotNetDemo.csproj|solutionrelative:apidotnetdemo\\controllers\\ticketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2203B2AB-0775-4357-A268-6885B35E3C6A}|ApiDotNetDemo\\ApiDotNetDemo.csproj|c:\\users\\sumi\\source\\repos\\apidotnetdemo\\apidotnetdemo\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2203B2AB-0775-4357-A268-6885B35E3C6A}|ApiDotNetDemo\\ApiDotNetDemo.csproj|solutionrelative:apidotnetdemo\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2203B2AB-0775-4357-A268-6885B35E3C6A}|ApiDotNetDemo\\ApiDotNetDemo.csproj|c:\\users\\sumi\\source\\repos\\apidotnetdemo\\apidotnetdemo\\dtos\\dtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2203B2AB-0775-4357-A268-6885B35E3C6A}|ApiDotNetDemo\\ApiDotNetDemo.csproj|solutionrelative:apidotnetdemo\\dtos\\dtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2203B2AB-0775-4357-A268-6885B35E3C6A}|ApiDotNetDemo\\ApiDotNetDemo.csproj|c:\\users\\sumi\\source\\repos\\apidotnetdemo\\apidotnetdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2203B2AB-0775-4357-A268-6885B35E3C6A}|ApiDotNetDemo\\ApiDotNetDemo.csproj|solutionrelative:apidotnetdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2203B2AB-0775-4357-A268-6885B35E3C6A}|ApiDotNetDemo\\ApiDotNetDemo.csproj|c:\\users\\sumi\\source\\repos\\apidotnetdemo\\apidotnetdemo\\models\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2203B2AB-0775-4357-A268-6885B35E3C6A}|ApiDotNetDemo\\ApiDotNetDemo.csproj|solutionrelative:apidotnetdemo\\models\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2203B2AB-0775-4357-A268-6885B35E3C6A}|ApiDotNetDemo\\ApiDotNetDemo.csproj|c:\\users\\sumi\\source\\repos\\apidotnetdemo\\apidotnetdemo\\migrations\\devicemanagementcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2203B2AB-0775-4357-A268-6885B35E3C6A}|ApiDotNetDemo\\ApiDotNetDemo.csproj|solutionrelative:apidotnetdemo\\migrations\\devicemanagementcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2203B2AB-0775-4357-A268-6885B35E3C6A}|ApiDotNetDemo\\ApiDotNetDemo.csproj|c:\\users\\sumi\\source\\repos\\apidotnetdemo\\apidotnetdemo\\migrations\\20250910073331_addrefreshtokentouseronly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2203B2AB-0775-4357-A268-6885B35E3C6A}|ApiDotNetDemo\\ApiDotNetDemo.csproj|solutionrelative:apidotnetdemo\\migrations\\20250910073331_addrefreshtokentouseronly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2203B2AB-0775-4357-A268-6885B35E3C6A}|ApiDotNetDemo\\ApiDotNetDemo.csproj|c:\\users\\sumi\\source\\repos\\apidotnetdemo\\apidotnetdemo\\helpers\\passwordhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2203B2AB-0775-4357-A268-6885B35E3C6A}|ApiDotNetDemo\\ApiDotNetDemo.csproj|solutionrelative:apidotnetdemo\\helpers\\passwordhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2203B2AB-0775-4357-A268-6885B35E3C6A}|ApiDotNetDemo\\ApiDotNetDemo.csproj|c:\\users\\sumi\\source\\repos\\apidotnetdemo\\apidotnetdemo\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2203B2AB-0775-4357-A268-6885B35E3C6A}|ApiDotNetDemo\\ApiDotNetDemo.csproj|solutionrelative:apidotnetdemo\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2203B2AB-0775-4357-A268-6885B35E3C6A}|ApiDotNetDemo\\ApiDotNetDemo.csproj|c:\\users\\sumi\\source\\repos\\apidotnetdemo\\apidotnetdemo\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2203B2AB-0775-4357-A268-6885B35E3C6A}|ApiDotNetDemo\\ApiDotNetDemo.csproj|solutionrelative:apidotnetdemo\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2203B2AB-0775-4357-A268-6885B35E3C6A}|ApiDotNetDemo\\ApiDotNetDemo.csproj|c:\\users\\sumi\\source\\repos\\apidotnetdemo\\apidotnetdemo\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2203B2AB-0775-4357-A268-6885B35E3C6A}|ApiDotNetDemo\\ApiDotNetDemo.csproj|solutionrelative:apidotnetdemo\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Dtos.cs",
+              "DocumentMoniker": "C:\\Users\\Sumi\\source\\repos\\ApiDotNetDemo\\ApiDotNetDemo\\Dtos\\Dtos.cs",
+              "RelativeDocumentMoniker": "ApiDotNetDemo\\Dtos\\Dtos.cs",
+              "ToolTip": "C:\\Users\\Sumi\\source\\repos\\ApiDotNetDemo\\ApiDotNetDemo\\Dtos\\Dtos.cs",
+              "RelativeToolTip": "ApiDotNetDemo\\Dtos\\Dtos.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAwBwAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T07:43:35.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "C:\\Users\\Sumi\\source\\repos\\ApiDotNetDemo\\ApiDotNetDemo\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "ApiDotNetDemo\\Controllers\\LoginController.cs",
+              "ToolTip": "C:\\Users\\Sumi\\source\\repos\\ApiDotNetDemo\\ApiDotNetDemo\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "ApiDotNetDemo\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAAAJgAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T06:01:30.972Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TicketController.cs",
+              "DocumentMoniker": "C:\\Users\\Sumi\\source\\repos\\ApiDotNetDemo\\ApiDotNetDemo\\Controllers\\TicketController.cs",
+              "RelativeDocumentMoniker": "ApiDotNetDemo\\Controllers\\TicketController.cs",
+              "ToolTip": "C:\\Users\\Sumi\\source\\repos\\ApiDotNetDemo\\ApiDotNetDemo\\Controllers\\TicketController.cs",
+              "RelativeToolTip": "ApiDotNetDemo\\Controllers\\TicketController.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAmwDoAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T00:33:42.367Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Ticket.cs",
+              "DocumentMoniker": "C:\\Users\\Sumi\\source\\repos\\ApiDotNetDemo\\ApiDotNetDemo\\Models\\Ticket.cs",
+              "RelativeDocumentMoniker": "ApiDotNetDemo\\Models\\Ticket.cs",
+              "ToolTip": "C:\\Users\\Sumi\\source\\repos\\ApiDotNetDemo\\ApiDotNetDemo\\Models\\Ticket.cs",
+              "RelativeToolTip": "ApiDotNetDemo\\Models\\Ticket.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T00:48:59.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Sumi\\source\\repos\\ApiDotNetDemo\\ApiDotNetDemo\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "ApiDotNetDemo\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Sumi\\source\\repos\\ApiDotNetDemo\\ApiDotNetDemo\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "ApiDotNetDemo\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T01:42:37.835Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DeviceManagementContext.cs",
+              "DocumentMoniker": "C:\\Users\\Sumi\\source\\repos\\ApiDotNetDemo\\ApiDotNetDemo\\Models\\DeviceManagementContext.cs",
+              "RelativeDocumentMoniker": "ApiDotNetDemo\\Models\\DeviceManagementContext.cs",
+              "ToolTip": "C:\\Users\\Sumi\\source\\repos\\ApiDotNetDemo\\ApiDotNetDemo\\Models\\DeviceManagementContext.cs",
+              "RelativeToolTip": "ApiDotNetDemo\\Models\\DeviceManagementContext.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAmwDIAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T01:39:39.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DeviceManagementContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\Sumi\\source\\repos\\ApiDotNetDemo\\ApiDotNetDemo\\Migrations\\DeviceManagementContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "ApiDotNetDemo\\Migrations\\DeviceManagementContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\Sumi\\source\\repos\\ApiDotNetDemo\\ApiDotNetDemo\\Migrations\\DeviceManagementContextModelSnapshot.cs",
+              "RelativeToolTip": "ApiDotNetDemo\\Migrations\\DeviceManagementContextModelSnapshot.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T02:25:42.038Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20250910073331_AddRefreshTokenToUserOnly.cs",
+              "DocumentMoniker": "C:\\Users\\Sumi\\source\\repos\\ApiDotNetDemo\\ApiDotNetDemo\\Migrations\\20250910073331_AddRefreshTokenToUserOnly.cs",
+              "RelativeDocumentMoniker": "ApiDotNetDemo\\Migrations\\20250910073331_AddRefreshTokenToUserOnly.cs",
+              "ToolTip": "C:\\Users\\Sumi\\source\\repos\\ApiDotNetDemo\\ApiDotNetDemo\\Migrations\\20250910073331_AddRefreshTokenToUserOnly.cs",
+              "RelativeToolTip": "ApiDotNetDemo\\Migrations\\20250910073331_AddRefreshTokenToUserOnly.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T02:25:29.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Sumi\\source\\repos\\ApiDotNetDemo\\ApiDotNetDemo\\Program.cs",
+              "RelativeDocumentMoniker": "ApiDotNetDemo\\Program.cs",
+              "ToolTip": "C:\\Users\\Sumi\\source\\repos\\ApiDotNetDemo\\ApiDotNetDemo\\Program.cs",
+              "RelativeToolTip": "ApiDotNetDemo\\Program.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAEgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T00:19:32.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PasswordHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Sumi\\source\\repos\\ApiDotNetDemo\\ApiDotNetDemo\\Helpers\\PasswordHelper.cs",
+              "RelativeDocumentMoniker": "ApiDotNetDemo\\Helpers\\PasswordHelper.cs",
+              "ToolTip": "C:\\Users\\Sumi\\source\\repos\\ApiDotNetDemo\\ApiDotNetDemo\\Helpers\\PasswordHelper.cs",
+              "RelativeToolTip": "ApiDotNetDemo\\Helpers\\PasswordHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T06:05:50.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Sumi\\source\\repos\\ApiDotNetDemo\\ApiDotNetDemo\\Models\\User.cs",
+              "RelativeDocumentMoniker": "ApiDotNetDemo\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Sumi\\source\\repos\\ApiDotNetDemo\\ApiDotNetDemo\\Models\\User.cs",
+              "RelativeToolTip": "ApiDotNetDemo\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T02:50:11.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Sumi\\source\\repos\\ApiDotNetDemo\\ApiDotNetDemo\\appsettings.json",
+              "RelativeDocumentMoniker": "ApiDotNetDemo\\appsettings.json",
+              "ToolTip": "C:\\Users\\Sumi\\source\\repos\\ApiDotNetDemo\\ApiDotNetDemo\\appsettings.json",
+              "RelativeToolTip": "ApiDotNetDemo\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-10T01:30:34.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Sumi\\source\\repos\\ApiDotNetDemo\\ApiDotNetDemo\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ApiDotNetDemo\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Sumi\\source\\repos\\ApiDotNetDemo\\ApiDotNetDemo\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ApiDotNetDemo\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-10T07:01:48.476Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

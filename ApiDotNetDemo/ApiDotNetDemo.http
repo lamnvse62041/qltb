@@ -1,0 +1,6 @@
+@ApiDotNetDemo_HostAddress = http://localhost:5156
+
+GET {{ApiDotNetDemo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
